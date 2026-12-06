@@ -1,0 +1,1405 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Priyanka Bagul - Python and Django Developer. Explore my professional experience, skills and projects.">
+
+    <title>Priyanka Bagul | Personal Portfolio</title>
+    <!-- Website Favicon -->
+<link rel="icon" type="image/png" href="{% static 'images/favicon.png' %}">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+
+<body>
+
+    <!-- Website Navigation -->
+    <header id="header">
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                PRIYANKA<span>.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <a href="#internships" class="nav-link">Internships</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-button">
+                Let's Connect
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </nav>
+    </header>
+
+
+    <!-- Main Website Content -->
+    <main>
+
+        <!-- Sections will be developed one by one -->
+
+
+<section id="home" class="hero-section">
+
+    <div class="hero-container">
+
+        <!-- Left Content -->
+        <div class="hero-content">
+
+            <div class="hero-tag">
+                <span class="status-dot"></span>
+                SOFTWARE DEVELOPER
+            </div>
+
+            <p class="hero-greeting">
+                Hello, I'm
+            </p>
+
+            <h1 class="hero-title">
+                Priyanka
+                <span>Bagul.</span>
+            </h1>
+
+            <h2 class="hero-subtitle">
+                Software Developer & Full-Stack Developer
+            </h2>
+
+            <p class="hero-description">
+                Building web applications, business management systems,
+                interactive dashboards and digital experiences.
+                Currently working at NIBE Pvt. Ltd., Fugewadi, Pune,
+                contributing to software development and digital solutions.
+            </p>
+
+            <div class="hero-technologies">
+                <span>Python</span>
+                <span>Django</span>
+                <span>FastAPI</span>
+                <span>JavaScript</span>
+                <span>React</span>
+            </div>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="primary-button">
+                    Explore My Work
+                    <span>↗</span>
+                </a>
+
+                <a href="#contact" class="secondary-button">
+                    Let's Connect
+                </a>
+
+            </div>
+
+            <div class="hero-socials">
+                <span>CONNECT WITH ME</span>
+
+                <a href="https://www.linkedin.com/in/priyanka-bagul-9b1205246/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    LinkedIn ↗
+                </a>
+
+                <a href="mailto:priyanka.bagul1404@gmail.com">
+                    Email ↗
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Right Visual -->
+        <div class="hero-visual">
+
+            <div class="hero-glow"></div>
+
+            <div class="hero-image-frame">
+
+                <img
+                    src="{% static 'images/profile-photo.jpeg' %}"
+                    alt="Priyanka Bagul - Software Developer"
+                    class="profile-photo"
+                >
+
+            </div>
+
+            <div class="floating-card card-top">
+                <span class="floating-icon">01</span>
+                <div>
+                    <strong>Creative Thinking</strong>
+                    <small>Ideas into solutions</small>
+                </div>
+            </div>
+
+            <div class="floating-card card-bottom">
+                <span class="floating-icon">02</span>
+                <div>
+                    <strong>Software Development</strong>
+                    <small>Building digital solutions</small>
+                </div>
+            </div>
+
+            <div class="orbit-circle"></div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-bottom-label">
+        <span>SCROLL TO EXPLORE</span>
+        <span class="scroll-line"></span>
+    </div>
+
+</section>
+
+
+<section id="about" class="about-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">GET TO KNOW ME</span>
+            <h2>About <span>Me</span></h2>
+            <p>My professional background, experience and approach to development.</p>
+        </div>
+
+        <div class="about-container">
+
+            <div class="about-left">
+
+                <div class="about-card">
+                    <span class="about-number">01</span>
+                    <h3>Software Development</h3>
+                    <p>Developing practical applications, business systems and digital solutions.</p>
+                </div>
+
+                <div class="about-card">
+                    <span class="about-number">02</span>
+                    <h3>Full-Stack Development</h3>
+                    <p>Working across frontend interfaces, backend functionality and database integration.</p>
+                </div>
+
+                <div class="about-card">
+                    <span class="about-number">03</span>
+                    <h3>Continuous Learning</h3>
+                    <p>Exploring new technologies and strengthening my development skills through practical projects.</p>
+                </div>
+
+            </div>
+
+            <div class="about-right">
+
+                <h3>Turning ideas into practical digital solutions.</h3>
+
+                <p>
+                    I am Priyanka Bagul, a Computer Engineering professional
+                    and Software Developer with experience in developing
+                    web applications, business management systems,
+                    interactive dashboards and responsive websites.
+                </p>
+
+                <p>
+                    Currently, I am working at <strong>NIBE Pvt. Ltd.,
+                    Fugewadi, Pune</strong>, contributing to software
+                    development, company websites and digital solutions.
+                    My development work includes an Inspection Call
+                    Management Dashboard, NIBE Investor CMS and
+                    corporate website enhancements.
+                </p>
+
+                <p>
+                    My technical experience spans Python, Django, FastAPI,
+                    JavaScript, React, Java, ASP.NET, C# and SQL databases.
+                    I enjoy understanding business requirements and
+                    transforming them into functional and user-friendly
+                    applications.
+                </p>
+
+                <div class="about-details">
+
+                    <div>
+                        <span>NAME</span>
+                        <strong>Priyanka Bagul</strong>
+                    </div>
+
+                    <div>
+                        <span>CURRENT ORGANIZATION</span>
+                        <strong>NIBE Pvt. Ltd.</strong>
+                    </div>
+
+                    <div>
+                        <span>LOCATION</span>
+                        <strong>Fugewadi, Pune</strong>
+                    </div>
+
+                    <div>
+                        <span>PROFESSIONAL FOCUS</span>
+                        <strong>Software & Web Development</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="experience" class="experience-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">MY CAREER JOURNEY</span>
+            <h2>Professional <span>Experience</span></h2>
+            <p>My professional journey, responsibilities and contributions.</p>
+        </div>
+
+        <div class="experience-timeline">
+
+            <!-- Current Employment -->
+            <div class="timeline-item">
+
+                <div class="timeline-marker"></div>
+
+                <div class="experience-card">
+
+                    <div class="experience-top">
+                        <div>
+                            <span class="experience-type">CURRENT POSITION</span>
+                            <h3>Software Developer</h3>
+                            <h4>NIBE Pvt. Ltd. – Fugewadi, Pune</h4>
+                        </div>
+
+                        <span class="experience-date">
+                            Present
+                        </span>
+                    </div>
+
+                    <p class="experience-description">
+                        Working on software development and digital solutions
+                        for business operations, including web applications,
+                        management dashboards, content management systems
+                        and corporate website development.
+                    </p>
+
+                    <ul class="experience-points">
+                        <li>Developing an Inspection Call Management Dashboard with role-based access, approval workflows, drawing management and reporting.</li>
+                        <li>Working on NIBE Investor CMS for managing and publishing investor-related documents and information.</li>
+                        <li>Developing and enhancing corporate website interfaces and content sections.</li>
+                        <li>Working with frontend technologies, backend frameworks and database integration.</li>
+                    </ul>
+
+                    <div class="experience-tags">
+                        <span>Python</span>
+                        <span>Django</span>
+                        <span>FastAPI</span>
+                        <span>JavaScript</span>
+                        <span>React</span>
+                        <span>SQL</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- HAL Experience -->
+            <div class="timeline-item">
+
+                <div class="timeline-marker"></div>
+
+                <div class="experience-card">
+
+                    <div class="experience-top">
+                        <div>
+                            <span class="experience-type">PREVIOUS EXPERIENCE</span>
+                            <h3>Apprentice – Software Developer</h3>
+                            <h4>Hindustan Aeronautics Limited (HAL), Ozar, Nashik Division</h4>
+                        </div>
+
+                        <span class="experience-date">
+                            1 Year
+                        </span>
+                    </div>
+
+                    <p class="experience-description">
+                        Worked in the IT Department as a Software Developer,
+                        contributing to the development and maintenance of
+                        internal applications using ASP.NET, C# and Oracle.
+                    </p>
+
+                    <ul class="experience-points">
+                        <li>Contributed to internal application development and maintenance.</li>
+                        <li>Worked on automating workflows and improving digital infrastructure.</li>
+                        <li>Developed and enhanced applications supporting aerospace manufacturing operations.</li>
+                    </ul>
+
+                    <div class="experience-tags">
+                        <span>ASP.NET</span>
+                        <span>C#</span>
+                        <span>Oracle</span>
+                        <span>Software Development</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Kiran Academy Training -->
+            <div class="timeline-item">
+
+                <div class="timeline-marker"></div>
+
+                <div class="experience-card">
+
+                    <div class="experience-top">
+                        <div>
+                            <span class="experience-type">INDUSTRIAL TRAINING</span>
+                            <h3>Full Stack Java Industrial Training</h3>
+                            <h4>Kiran Academy, Pune</h4>
+                        </div>
+
+                        <span class="experience-date">
+                            Training
+                        </span>
+                    </div>
+
+                    <p class="experience-description">
+                        Completed specialized Full Stack Java training
+                        under the CSR batch program, gaining practical
+                        knowledge of backend development and frontend
+                        application development.
+                    </p>
+
+                    <ul class="experience-points">
+                        <li>Worked with JDBC, Hibernate, Spring Boot, Servlets and Spring MVC.</li>
+                        <li>Learned Core Java, Advanced Java and MySQL.</li>
+                        <li>Developed responsive user interfaces using Angular.</li>
+                    </ul>
+
+                    <div class="experience-tags">
+                        <span>Core Java</span>
+                        <span>Advanced Java</span>
+                        <span>Spring Boot</span>
+                        <span>Hibernate</span>
+                        <span>MySQL</span>
+                        <span>Angular</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="projects" class="projects-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">MY WORK</span>
+            <h2>Featured <span>Projects</span></h2>
+            <p>Business applications, management systems and software solutions developed through practical experience.</p>
+        </div>
+
+        <div class="projects-grid">
+
+            <!-- Project 1 -->
+            <article class="project-card">
+
+                <div class="project-image project-image-one">
+                    <span>01</span>
+                    <div class="project-image-text">INSPECTION<br>DASHBOARD</div>
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">BUSINESS MANAGEMENT SYSTEM</span>
+
+                    <h3>Inspection Call Management Dashboard</h3>
+
+                    <p>
+                        A comprehensive dashboard for managing inspection
+                        calls, employee and vendor accounts, drawing
+                        approvals, inspection workflows, activity logs
+                        and operational reports.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                        <span>SQLite</span>
+                        <span>JavaScript</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="#contact">Project Details ↗</a>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card">
+
+                <div class="project-image project-image-two">
+                    <span>02</span>
+                    <div class="project-image-text">INVESTOR<br>PORTAL</div>
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">CONTENT MANAGEMENT SYSTEM</span>
+
+                    <h3>NIBE Investor CMS</h3>
+
+                    <p>
+                        A Django-based content management platform for
+                        managing investor-related documents, publishing
+                        corporate information and organizing financial
+                        and regulatory disclosures through an admin interface.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Django</span>
+                        <span>JavaScript</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Database</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="#contact">Project Details ↗</a>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card">
+
+                <div class="project-image project-image-three">
+                    <span>03</span>
+                    <div class="project-image-text">CORPORATE<br>WEBSITE</div>
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">CORPORATE WEBSITE</span>
+
+                    <h3>NIBE Corporate Website</h3>
+
+                    <p>
+                        Website development and enhancement work,
+                        including responsive layouts, corporate content
+                        sections, image carousels, video banners and
+                        improved presentation of company information.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Django Templates</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="#contact">Project Details ↗</a>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- Project 4 -->
+            <article class="project-card">
+
+                <div class="project-image project-image-one">
+                    <span>04</span>
+                    <div class="project-image-text">GATE PASS<br>SYSTEM</div>
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">WEB APPLICATION</span>
+
+                    <h3>One-Day Gate Pass System – HAL Nashik</h3>
+
+                    <p>
+                        Developed a system to manage and automate
+                        one-day visitor gate passes, improving
+                        security and operational efficiency.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>ASP.NET</span>
+                        <span>C#</span>
+                        <span>Oracle</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="#contact">Project Details ↗</a>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- Project 5 -->
+            <article class="project-card">
+
+                <div class="project-image project-image-two">
+                    <span>05</span>
+                    <div class="project-image-text">HAL<br>TOWNSHIP</div>
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">INFORMATION SYSTEM</span>
+
+                    <h3>HAL Township Ozar, Nashik</h3>
+
+                    <p>
+                        Designed a system to display available shop
+                        and quarter details within HAL Township,
+                        improving property visibility and accessibility.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>ASP.NET</span>
+                        <span>C#</span>
+                        <span>Oracle</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="#contact">Project Details ↗</a>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- Project 6 -->
+            <article class="project-card">
+
+                <div class="project-image project-image-three">
+                    <span>06</span>
+                    <div class="project-image-text">HAL WEBSITE<br>ENHANCEMENT</div>
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">WEBSITE ENHANCEMENT</span>
+
+                    <h3>HAL Website Enhancement</h3>
+
+                    <p>
+                        Enhanced the HAL website by implementing
+                        a dynamic image slider and integrating
+                        a daily temperature display based on
+                        user requirements.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>ASP.NET</span>
+                        <span>C#</span>
+                        <span>Oracle</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="#contact">Project Details ↗</a>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- Project 7 -->
+            <article class="project-card">
+
+                <div class="project-image project-image-one">
+                    <span>07</span>
+                    <div class="project-image-text">INVENTORY<br>DASHBOARD</div>
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">DATA VISUALIZATION</span>
+
+                    <h3>IMM Non-Moving Dashboard</h3>
+
+                    <p>
+                        A data visualization tool for tracking and
+                        analyzing non-moving inventory, identifying
+                        stagnant stock and supporting inventory
+                        optimization through charts, filters and alerts.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Dashboard</span>
+                        <span>Data Visualization</span>
+                        <span>Analytics</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="#contact">Project Details ↗</a>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- Project 8 -->
+            <article class="project-card">
+
+                <div class="project-image project-image-two">
+                    <span>08</span>
+                    <div class="project-image-text">MICROBIOLOGY<br>SYSTEM</div>
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">MANAGEMENT SYSTEM</span>
+
+                    <h3>Microbiology Examination System</h3>
+
+                    <p>
+                        A system designed for the Pathology Department
+                        to streamline sample tracking, test processing
+                        and result reporting for microbiological
+                        investigations.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Software Development</span>
+                        <span>Data Management</span>
+                        <span>Reporting</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="#contact">Project Details ↗</a>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- Project 9 -->
+            <article class="project-card">
+
+                <div class="project-image project-image-three">
+                    <span>09</span>
+                    <div class="project-image-text">AOD MSR<br>DASHBOARD</div>
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">TRACKING DASHBOARD</span>
+
+                    <h3>AOD Outsourcing MSR Part Dashboard</h3>
+
+                    <p>
+                        A tracking and monitoring tool for outsourced
+                        MSR parts under the Aircraft Overhaul Division,
+                        helping monitor part movement, vendor performance
+                        and repair turnaround time.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Dashboard</span>
+                        <span>Part Tracking</span>
+                        <span>Vendor Monitoring</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="#contact">Project Details ↗</a>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- Project 10 -->
+            <article class="project-card">
+
+                <div class="project-image project-image-one">
+                    <span>10</span>
+                    <div class="project-image-text">ROOM BOOKING<br>APPLICATION</div>
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">ANDROID APPLICATION</span>
+
+                    <h3>Room Booking Application for Bhakta Niwas</h3>
+
+                    <p>
+                        An application designed to manage room bookings
+                        for Bhakta Niwas and hotels, streamlining
+                        booking operations for staff and customers.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Android</span>
+                        <span>MySQL</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="#contact">Project Details ↗</a>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- Project 11 -->
+            <article class="project-card">
+
+                <div class="project-image project-image-two">
+                    <span>11</span>
+                    <div class="project-image-text">FOUNDATION<br>SHADE AI</div>
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">COMPUTER VISION</span>
+
+                    <h3>Foundation Makeup Shade Recommendation System</h3>
+
+                    <p>
+                        An application that recommends foundation
+                        shades based on skin tone recognition
+                        using computer vision techniques.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Android</span>
+                        <span>MySQL</span>
+                        <span>Computer Vision</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="#contact">Project Details ↗</a>
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- Project 12 -->
+            <article class="project-card">
+
+                <div class="project-image project-image-three">
+                    <span>12</span>
+                    <div class="project-image-text">PERSONAL<br>PORTFOLIO</div>
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">PERSONAL WEBSITE</span>
+
+                    <h3>Personal Resume Website</h3>
+
+                    <p>
+                        A responsive personal portfolio website
+                        presenting my professional profile,
+                        experience, projects, technical skills
+                        and career journey.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Django</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="#contact">Project Details ↗</a>
+                    </div>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="skills" class="skills-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">MY EXPERTISE</span>
+            <h2>Technical <span>Skills</span></h2>
+            <p>Technologies, programming languages and tools I have learned and worked with throughout my development journey.</p>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <div class="skill-card-header">
+                    <span class="skill-icon">01</span>
+                    <h3>Programming Languages</h3>
+                </div>
+                <div class="skill-tags">
+                    <span>Python</span>
+                    <span>Java</span>
+                    <span>C</span>
+                    <span>C++</span>
+                    <span>C#</span>
+                    <span>VB.NET</span>
+                    <span>PHP</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-card-header">
+                    <span class="skill-icon">02</span>
+                    <h3>Web Development</h3>
+                </div>
+                <div class="skill-tags">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>React</span>
+                    <span>Angular</span>
+                    <span>AngularJS</span>
+                    <span>ASP.NET</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-card-header">
+                    <span class="skill-icon">03</span>
+                    <h3>Backend & Frameworks</h3>
+                </div>
+                <div class="skill-tags">
+                    <span>Django</span>
+                    <span>FastAPI</span>
+                    <span>Spring Boot</span>
+                    <span>Hibernate</span>
+                    <span>JDBC</span>
+                    <span>Servlets</span>
+                    <span>Spring MVC</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-card-header">
+                    <span class="skill-icon">04</span>
+                    <h3>Database Technologies</h3>
+                </div>
+                <div class="skill-tags">
+                    <span>MySQL</span>
+                    <span>Oracle</span>
+                    <span>SQLite</span>
+                    <span>SQL</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-card-header">
+                    <span class="skill-icon">05</span>
+                    <h3>Platforms & Application Development</h3>
+                </div>
+                <div class="skill-tags">
+                    <span>Android</span>
+                    <span>AWS</span>
+                    <span>Computer Vision</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-card-header">
+                    <span class="skill-icon">06</span>
+                    <h3>Development Tools</h3>
+                </div>
+                <div class="skill-tags">
+                    <span>Git</span>
+                    <span>GitHub</span>
+                    <span>VS Code</span>
+                    <span>Figma</span>
+                    <span>REST APIs</span>
+                </div>
+            </div>
+
+        </div>
+<br>
+        <div class="skills-note">
+            <p>
+                <strong>Professional Focus:</strong>
+                Full-Stack Development, Business Applications,
+                Dashboard Development, Database Integration
+                and Responsive Web Design.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="education" class="education-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">ACADEMIC BACKGROUND</span>
+            <h2>My <span>Education</span></h2>
+            <p>My academic journey in Computer Engineering, building the foundation for my career in software development.</p>
+        </div>
+
+        <div class="education-grid">
+
+            <!-- Bachelor's Degree -->
+            <article class="education-card">
+                <div class="education-year">2022 – 2024</div>
+
+                <div class="education-content">
+                    <span class="education-level">BACHELOR'S DEGREE</span>
+
+                    <h3>Bachelor of Computer Engineering</h3>
+
+                    <h4>S.N.D. College of Engineering, Yeola</h4>
+
+                    <p>
+                        Advanced studies in computer engineering,
+                        software development and information technology.
+                    </p>
+
+                    <div class="education-result">
+                        <span>Academic Score</span>
+                        <strong>77.61%</strong>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Diploma -->
+            <article class="education-card">
+                <div class="education-year">2018 – 2021</div>
+
+                <div class="education-content">
+                    <span class="education-level">DIPLOMA</span>
+
+                    <h3>Diploma in Computer Engineering</h3>
+
+                    <h4>S.N.D. Polytechnic, Babhulgaon, Yeola</h4>
+
+                    <p>
+                        Developed foundational knowledge of
+                        programming, computer systems and
+                        application development.
+                    </p>
+
+                    <div class="education-result">
+                        <span>Academic Score</span>
+                        <strong>87.94%</strong>
+                    </div>
+                </div>
+            </article>
+
+            <!-- SSC -->
+            <article class="education-card">
+                <div class="education-year">2017 – 2018</div>
+
+                <div class="education-content">
+                    <span class="education-level">SECONDARY EDUCATION</span>
+
+                    <h3>Secondary School Certificate (SSC)</h3>
+
+                    <h4>Swami Muktanand Vidhyalaya</h4>
+
+                    <p>
+                        Completed secondary education,
+                        establishing the academic foundation
+                        for further studies in engineering.
+                    </p>
+
+                    <div class="education-result">
+                        <span>Academic Score</span>
+                        <strong>84.60%</strong>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Internships Section -->
+<section id="internships" class="internships-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">PRACTICAL EXPERIENCE</span>
+            <h2>My <span>Internships</span></h2>
+            <p>Practical training experiences that helped me develop programming and web development skills.</p>
+        </div>
+
+        <br>
+        <div class="experience-grid">
+
+            <!-- Internship 1 -->
+            <article class="experience-card">
+
+                <div class="experience-date">7 DAYS</div>
+
+                <div class="experience-content">
+                    <span class="experience-type">TECHNICAL INTERNSHIP</span>
+
+                    <h3>VB.NET Internship</h3>
+
+                    <h4>Spark InfoTech Software Solutions</h4>
+
+                    <p>Kopargaon, Dist. Ahmednagar</p>
+
+                    <p>
+                        Practical exposure to VB.NET programming
+                        and software development fundamentals.
+                    </p>
+
+                    <div class="experience-tags">
+                        <span>VB.NET</span>
+                        <span>Programming</span>
+                    </div>
+                </div>
+
+            </article>
+<br>
+            <!-- Internship 2 -->
+            <article class="experience-card">
+
+                <div class="experience-date">6 WEEKS</div>
+
+                <div class="experience-content">
+                    <span class="experience-type">WEB DEVELOPMENT INTERNSHIP</span>
+
+                    <h3>Web Development Internship</h3>
+
+                    <h4>Assimilate Technology Pvt. Ltd.</h4>
+
+                    <p>Pune, Maharashtra</p>
+
+                    <p>
+                        Practical training in web development
+                        concepts and website creation.
+                    </p>
+
+                    <div class="experience-tags">
+                        <span>Web Development</span>
+                        <span>Website Design</span>
+                    </div>
+                </div>
+
+            </article>
+<br>
+            <!-- Internship 3 -->
+            <article class="experience-card">
+
+                <div class="experience-date">6 WEEKS</div>
+
+                <div class="experience-content">
+                    <span class="experience-type">WEB DEVELOPMENT INTERNSHIP</span>
+
+                    <h3>Web Development Internship</h3>
+
+                    <h4>Sunanda InfoTech Pvt. Ltd.</h4>
+
+                    <p>Nashik, Maharashtra</p>
+
+                    <p>
+                        Practical exposure to website development
+                        and the fundamentals of building web-based
+                        applications.
+                    </p>
+
+                    <div class="experience-tags">
+                        <span>Web Development</span>
+                        <span>Application Development</span>
+                    </div>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Certifications Section -->
+<section id="certifications" class="certifications-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">LEARNING & DEVELOPMENT</span>
+            <h2>My <span>Certifications</span></h2>
+            <p>Professional courses, workshops and certifications reflecting my commitment to continuous learning.</p>
+        </div>
+<br>
+        <div class="certifications-grid">
+
+            <article class="certification-card">
+                <span class="certification-number">01</span>
+                <div class="certification-content">
+                    <h3>Google UX Design</h3>
+                    <p>Google – Coursera</p>
+                    <span class="certification-category">UI / UX DESIGN</span>
+                </div>
+            </article>
+
+            <article class="certification-card">
+                <span class="certification-number">02</span>
+                <div class="certification-content">
+                    <h3>Python Object-Oriented Programming</h3>
+                    <p>LinkedIn Learning</p>
+                    <span class="certification-category">PYTHON</span>
+                </div>
+            </article>
+
+            <article class="certification-card">
+                <span class="certification-number">03</span>
+                <div class="certification-content">
+                    <h3>Google Data Analytics</h3>
+                    <p>Google – Coursera</p>
+                    <span class="certification-category">DATA ANALYTICS</span>
+                </div>
+            </article>
+
+            <article class="certification-card">
+                <span class="certification-number">04</span>
+                <div class="certification-content">
+                    <h3>Microsoft Tinder Clone Bootcamp</h3>
+                    <p>Microsoft</p>
+                    <span class="certification-category">DEVELOPMENT BOOTCAMP</span>
+                </div>
+            </article>
+
+            <article class="certification-card">
+                <span class="certification-number">05</span>
+                <div class="certification-content">
+                    <h3>C++ Hands-on Cloud Computing with AWS</h3>
+                    <p>Devtown</p>
+                    <span class="certification-category">C++ / CLOUD COMPUTING</span>
+                </div>
+            </article>
+
+            <article class="certification-card">
+                <span class="certification-number">06</span>
+                <div class="certification-content">
+                    <h3>Figma Prototyping Workshop</h3>
+                    <p>Debug Solutions</p>
+                    <span class="certification-category">UI / UX DESIGN</span>
+                </div>
+            </article>
+
+            <article class="certification-card">
+                <span class="certification-number">07</span>
+                <div class="certification-content">
+                    <h3>Full Stack Web Development</h3>
+                    <p>Edureka</p>
+                    <span class="certification-category">WEB DEVELOPMENT</span>
+                </div>
+            </article>
+
+            <article class="certification-card">
+                <span class="certification-number">08</span>
+                <div class="certification-content">
+                    <h3>Google Cyber Security</h3>
+                    <p>Google – Coursera</p>
+                    <span class="certification-category">CYBER SECURITY</span>
+                </div>
+            </article>
+
+            <article class="certification-card">
+                <span class="certification-number">09</span>
+                <div class="certification-content">
+                    <h3>VB.NET Workshop</h3>
+                    <p>Debug Solutions</p>
+                    <span class="certification-category">PROGRAMMING</span>
+                </div>
+            </article>
+
+            <article class="certification-card">
+                <span class="certification-number">10</span>
+                <div class="certification-content">
+                    <h3>Android Workshop</h3>
+                    <p>Debug Solutions</p>
+                    <span class="certification-category">ANDROID DEVELOPMENT</span>
+                </div>
+            </article>
+
+            <article class="certification-card">
+                <span class="certification-number">11</span>
+                <div class="certification-content">
+                    <h3>Google Project Management</h3>
+                    <p>Google – Coursera</p>
+                    <span class="certification-category">PROJECT MANAGEMENT</span>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="contact" class="contact-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">GET IN TOUCH</span>
+            <h2>Let's Start a <span>Conversation</span></h2>
+            <p>Have a project, opportunity or collaboration in mind?</p>
+        </div>
+
+        <div class="contact-container">
+
+            <!-- Contact Information -->
+            <div class="contact-info">
+
+                <h3>Let's work together.</h3>
+
+                <p>
+                    I'm interested in discussing software development
+                    projects, web applications, business solutions
+                    and professional opportunities.
+                </p>
+
+                <div class="contact-detail">
+                    <span class="contact-detail-label">EMAIL ADDRESS</span>
+                    <a href="mailto:priyanka.bagul1404@gmail.com">
+                        priyanka.bagul1404@gmail.com
+                    </a>
+                </div>
+
+                <div class="contact-detail">
+                    <span class="contact-detail-label">PHONE NUMBER</span>
+                    <a href="tel:+919588494567">
+                        +91 95884 94567
+                    </a>
+                </div>
+
+                <div class="contact-detail">
+                    <span class="contact-detail-label">LOCATION</span>
+                    <p>Maharashtra, India</p>
+                </div>
+
+                <div class="contact-detail">
+                    <span class="contact-detail-label"> LinkedIn </span>
+                    <a href="https://www.linkedin.com/in/priyanka-bagul-9b1205246/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View LinkedIn Profile ↗
+                    </a>
+                </div>
+
+              
+
+            </div>
+
+            <!-- Direct Contact -->
+            <div class="contact-form-wrapper">
+
+                <h3>Have a project in mind?</h3>
+
+                <p>
+                    Whether you are looking for a website,
+                    a business application, a dashboard or
+                    technical support, feel free to contact me.
+                </p>
+
+                <div class="contact-detail">
+                    <span class="contact-detail-label">FOR PROJECT ENQUIRIES</span>
+                    <a href="mailto:priyanka.bagul1404@gmail.com?subject=Project%20Enquiry">
+                        priyanka.bagul1404@gmail.com
+                    </a>
+                </div>
+
+                <a href="mailto:priyanka.bagul1404@gmail.com?subject=Professional%20Enquiry"
+                   class="contact-submit">
+                    Send an Email
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+    <!-- Website Footer -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <a href="#home" class="footer-logo">PRIYANKA<span>.</span></a>
+                <p>Building ideas into digital experiences.</p>
+            </div>
+
+            
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="#internships">Internships</a>
+                <a href="#certifications">Certifications</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+
+            <div class="footer-bottom">
+                <p>© 2026 Priyanka Bagul. All Rights Reserved.</p>
+                <a href="#home">Back to Top ↑</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Main JavaScript -->
+    <script src="{% static 'js/main.js' %}"></script>
+
+</body>
+</html>
